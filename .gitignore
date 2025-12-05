@@ -1,0 +1,7 @@
+# Ignore everything by default
+*
+
+# Allow specific files
+!IDS capstone project spec sheet.pdf
+!*.ipynb
+!.gitignore
